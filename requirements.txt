@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langchain-google-genai
+python-dotenv
+faiss-cpu
+unstructured
+pypdf
+docx2txt
